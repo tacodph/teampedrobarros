@@ -1,4 +1,4 @@
-import{c}from"./createLucideIcon-Bbd7tbmN.js";/**
+import{c}from"./AppLogo.vue_vue_type_script_setup_true_lang-B93wYpbl.js";/**
  * @license lucide-vue-next v0.468.0 - ISC
  *
  * This source code is licensed under the ISC license.

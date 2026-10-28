@@ -78,6 +78,44 @@ const navLinks = [
     { href: '#detalhes', label: 'Detalhes' },
     { href: '#como-funciona', label: 'Como funciona' },
     { href: '#equipe', label: 'Equipe' },
+    { href: '#parceiros', label: 'Parceiros' },
+];
+
+const partners = [
+    {
+        name: 'Thaís Moraes',
+        tag: 'SAÚDE E ESTÉTICA',
+        logo: '/images/logoThaisMoraes.png',
+        detail: 'CRN1 7235',
+        lines: ['Nutrição Esportiva · Performance', 'Emagrecimento e metabolismo feminino', 'Intestino · Hormônio · NutriGenética', 'Emagrecimento Avançado'],
+        instagram: 'https://www.instagram.com/thaismoraesnutri/',
+        instagramLabel: '@thaismoraesnutri',
+        phone: '61 99854-8549',
+        whats: 'https://wa.me/5561998548549?text=' + encodeURIComponent('Olá! Vim pelo site do Team Pedro Barros e gostaria de agendar uma consulta.'),
+    },
+    {
+        name: 'BioCake',
+        tag: 'DOCES FUNCIONAIS',
+        logo: '/images/BioCake.png',
+        detail: 'Brasília DF',
+        lines: ['Primeira loja de doces funcionais em Brasília a base de biomassa de banana verde', 'Sem glúten e sem lácteos'],
+        instagram: 'https://www.instagram.com/bioecake/',
+        instagramLabel: '@bioecake',
+        phone: '61 98458-2588',
+        whats: 'https://wa.me/5561984582588?text=' + encodeURIComponent('Olá! Vim pelo site do Team Pedro Barros e gostaria de encomendar um BioCake.'),
+        menu: 'https://drive.google.com/file/d/1RjSSDfhN6dAxtcffof5FXfEJTOKY-IRo/view?pli=1',
+    },
+    {
+        name: 'MACAW Crossfit',
+        tag: 'CROSSFIT',
+        logo: '/images/logoMAcaw.png',
+        detail: 'Brasília DF',
+        lines: ['A casa da arara mais famosa do DF'],
+        instagram: 'https://www.instagram.com/macaw.cf/',
+        instagramLabel: '@macaw.cf',
+        phone: '61 99853-4177',
+        whats: 'https://wa.me/5561998534177?text=' + encodeURIComponent('Olá! Vim pelo site do Team Pedro Barros e gostaria de agendar uma aula grátis.'),
+    },
 ];
 </script>
 
@@ -367,7 +405,7 @@ const navLinks = [
                                 @pedrobarrosof
                             </a>
                             <a
-                                href="https://wa.me/5561998401811"
+                                :href="'https://wa.me/5561998401811?text=' + encodeURIComponent('Olá! Vim pelo site do Team Pedro Barros e gostaria de agendar uma aula.')"
                                 target="_blank"
                                 rel="noopener"
                                 class="text-lg font-extrabold tracking-wide text-brand-gold hover:text-white"
@@ -406,12 +444,71 @@ const navLinks = [
                                 @thaismoraesnutri
                             </a>
                             <a
-                                href="https://wa.me/5561998548549"
+                                :href="'https://wa.me/5561998548549?text=' + encodeURIComponent('Olá! Vim pelo site do Team Pedro Barros e gostaria de agendar uma consulta.')"
                                 target="_blank"
                                 rel="noopener"
                                 class="text-lg font-extrabold tracking-wide text-brand-gold hover:text-white"
                             >
                                 61 99854-8549
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="parceiros" class="relative z-[1] mx-auto max-w-[1200px] px-6 pb-6 pt-14">
+            <div class="flex justify-center">
+                <h2
+                    class="clip-heading-alt m-0 -rotate-3 bg-white px-11 pb-2.5 pt-3.5 font-display text-[clamp(30px,4vw,46px)] font-normal leading-none text-brand-ink"
+                >
+                    NOSSOS PARCEIROS
+                </h2>
+            </div>
+            <p class="mx-auto mt-8 max-w-[640px] text-center text-lg font-semibold text-brand-muted">
+                Quem está junto com o Team Pedro Barros apoiando este desafio.
+            </p>
+            <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
+                <div
+                    v-for="p in partners"
+                    :key="p.name"
+                    class="grid grid-cols-1 items-center gap-6 border border-brand-gold/35 bg-brand-card p-6 sm:grid-cols-[minmax(0,160px)_minmax(0,1fr)]"
+                >
+                    <div class="flex aspect-square items-center justify-center">
+                        <img :src="p.logo" :alt="p.name" class="max-h-full max-w-full object-contain" />
+                    </div>
+                    <div class="flex min-w-0 flex-col gap-2.5">
+                        <div class="text-base font-extrabold tracking-[2px] text-brand-gold">{{ p.tag }}</div>
+                        <div class="font-display text-[34px] leading-none">{{ p.name.toUpperCase() }}</div>
+                        <div class="text-base font-semibold tracking-wide text-brand-muted">{{ p.detail }}</div>
+                        <div class="flex flex-col gap-1 text-lg font-semibold leading-snug text-white">
+                            <span v-for="l in p.lines" :key="l">{{ l }}</span>
+                        </div>
+                        <div class="flex flex-wrap gap-x-5 gap-y-2">
+                            <a
+                                :href="p.instagram"
+                                target="_blank"
+                                rel="noopener"
+                                class="text-lg font-extrabold tracking-wide text-brand-gold hover:text-white"
+                            >
+                                {{ p.instagramLabel }}
+                            </a>
+                            <a
+                                :href="p.whats"
+                                target="_blank"
+                                rel="noopener"
+                                class="text-lg font-extrabold tracking-wide text-brand-gold hover:text-white"
+                            >
+                                {{ p.phone }}
+                            </a>
+                            <a
+                                v-if="p.menu"
+                                :href="p.menu"
+                                target="_blank"
+                                rel="noopener"
+                                class="text-lg font-extrabold tracking-wide text-brand-gold hover:text-white"
+                            >
+                                Ver cardápio
                             </a>
                         </div>
                     </div>
