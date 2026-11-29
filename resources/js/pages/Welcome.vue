@@ -116,6 +116,17 @@ const partners = [
         phone: '61 99853-4177',
         whats: 'https://wa.me/5561998534177?text=' + encodeURIComponent('Olá! Vim pelo site do Team Pedro Barros e gostaria de agendar uma aula grátis.'),
     },
+    {
+        name: 'Personalize Brazil',
+        tag: 'PERSONALIZADOS',
+        logo: '/images/logoPersonalizeBrazil.jpg',
+        detail: 'Brasília DF',
+        lines: ['Garrafas, canecas e produtos personalizados'],
+        instagram: 'https://www.instagram.com/personalizebrazil/',
+        instagramLabel: '@personalizebrazil',
+        phone: '61 99301-3693',
+        whats: 'https://wa.me/5561993013693?text=' + encodeURIComponent('Olá! Vim pelo site do Team Pedro Barros e gostaria de fazer um orçamento.'),
+    },
 ];
 </script>
 
