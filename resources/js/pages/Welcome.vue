@@ -85,7 +85,7 @@ const partners = [
     {
         name: 'Thaís Moraes',
         tag: 'SAÚDE E ESTÉTICA',
-        logo: '/images/logoThaisMoraes.png',
+        logo: '/images/logoThaisMoraes-sm.png',
         detail: 'CRN1 7235',
         lines: ['Nutrição Esportiva · Performance', 'Emagrecimento e metabolismo feminino', 'Intestino · Hormônio · NutriGenética', 'Emagrecimento Avançado'],
         instagram: 'https://www.instagram.com/thaismoraesnutri/',
@@ -130,7 +130,7 @@ const partners = [
     {
         name: 'Triade BSB',
         tag: 'PARCEIRO',
-        logo: '/images/triadebsb.fw.png',
+        logo: '/images/triadebsb.png',
         detail: 'Brasília DF',
         lines: [],
         instagram: 'https://www.instagram.com/triadebsb/',
@@ -141,7 +141,7 @@ const partners = [
     {
         name: 'Pratas Joy',
         tag: 'SEMIJOIAS EM PRATA',
-        logo: '/images/pratajoy.fw.png',
+        logo: '/images/pratajoy.png',
         detail: 'Brasília DF',
         lines: [],
         instagram: 'https://www.instagram.com/pratassjoy/',
@@ -152,7 +152,7 @@ const partners = [
     {
         name: 'Beefit Wear',
         tag: 'MODA FITNESS',
-        logo: '/images/beefit.fw.png',
+        logo: '/images/beefit.png',
         detail: 'Brasília DF',
         lines: [],
         instagram: 'https://www.instagram.com/beefitwear/',
@@ -519,7 +519,7 @@ const partners = [
                     class="grid grid-cols-1 items-center gap-6 border border-brand-gold/35 bg-brand-card p-6 sm:grid-cols-[minmax(0,160px)_minmax(0,1fr)]"
                 >
                     <div class="flex aspect-square items-center justify-center">
-                        <img :src="p.logo" :alt="p.name" class="max-h-full max-w-full object-contain" />
+                        <img :src="p.logo" :alt="p.name" loading="lazy" class="max-h-full max-w-full object-contain" />
                     </div>
                     <div class="flex min-w-0 flex-col gap-2.5">
                         <div class="text-base font-extrabold tracking-[2px] text-brand-gold">{{ p.tag }}</div>
